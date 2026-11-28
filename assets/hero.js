@@ -102,7 +102,7 @@
       var s = document.createElement("span");
       s.className = "pt";
       var size = 3 + Math.random() * 5;
-      s.style.cssText = "left:" + (Math.random() * 100) + "%;width:" + size + "px;height:" + size + "px;animation-duration:" + (8 + Math.random() * 10) + "s;animation-delay:-" + (Math.random() * 12) + "s;background:" + ["#22d3ee", "#8b5cf6", "#f472b6", "#fbbf24"][p % 4];
+      s.style.cssText = "left:" + (Math.random() * 100) + "%;width:" + size + "px;height:" + size + "px;animation-duration:" + (8 + Math.random() * 10) + "s;animation-delay:-" + (Math.random() * 12) + "s;background:" + ["#22d3ee", "#3b82f6", "#5eead4", "#fbbf24"][p % 4];
       hero.appendChild(s);
     }
 

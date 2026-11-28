@@ -30,6 +30,7 @@
   }
 
   // palabra rotativa del título
+  if ($("#rot")) {
   var words = ["empresas modernas", "tus procesos", "tus datos", "tu equipo"], wi = 0, rot = $("#rot");
   setInterval(function () {
     rot.style.opacity = 0; rot.style.transform = "translateY(10px)";
@@ -39,6 +40,7 @@
     }, 350);
   }, 2800);
   rot.style.transition = "opacity .35s, transform .35s";
+  }
 
   // marquesina
   var tags = ["Desarrollo a medida", "Automatización", "Análisis de datos", "Tableros", "Sistemas web", "Integraciones", "Instalación en campo", "Infraestructura", "Soporte continuo", "Asesoría"];
@@ -169,9 +171,9 @@
   (function () {
     var feed = $("#feed"); if (!feed) return;
     var act = 419, S = { in: 286, lu: 34, out: 12 };
-    var Z = [{ n: "Zona A", t: 57, p: 38, c: "#8b5cf6" }, { n: "Zona B", t: 23, p: 17, c: "#22d3ee" }, { n: "Zona C", t: 31, p: 21, c: "#34d399" }];
+    var Z = [{ n: "Zona A", t: 57, p: 38, c: "#3b82f6" }, { n: "Zona B", t: 23, p: 17, c: "#22d3ee" }, { n: "Zona C", t: 31, p: 21, c: "#34d399" }];
     var names = ["Ana Ríos", "Luis Paredes", "Marta Quispe", "Diego Salas", "Rosa Huamán", "Jorge Vega", "Lucía Torres", "Pedro Mamani", "Carla Díaz", "Iván Rojas", "Elena Cruz", "Mateo León"];
-    var cols = ["#8b5cf6", "#22d3ee", "#f472b6", "#fbbf24", "#34d399", "#fb7185"];
+    var cols = ["#3b82f6", "#22d3ee", "#5eead4", "#fbbf24", "#34d399", "#fb7185"];
     var lab = { in: "Ingreso", lu: "Almuerzo", out: "Salida" };
     var map = { in: "k-in", lu: "k-lu", out: "k-out" };
     function rnd(n) { return Math.floor(Math.random() * n); }
