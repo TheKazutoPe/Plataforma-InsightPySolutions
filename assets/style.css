@@ -19,7 +19,7 @@ a{color:inherit;text-decoration:none}
 /* header */
 header{position:sticky;top:0;z-index:60;background:rgba(7,11,34,.7);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
-.logo svg{height:38px;width:auto;display:block}
+.logo{display:flex;align-items:center;gap:12px}.logo img{height:40px;width:auto;display:block;filter:drop-shadow(0 0 12px rgba(34,211,238,.35))}.logo .lt{font-family:Sora,sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-.01em;color:#fff}.logo .lt b{color:#3fb4de}
 nav ul{display:flex;gap:30px;list-style:none}
 nav a{font-size:.92rem;font-weight:600;color:var(--mut);transition:.2s;position:relative}nav a:hover{color:#fff}
 nav a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--grad);transition:.3s}nav a:hover::after{width:100%}
@@ -137,7 +137,7 @@ section{position:relative;padding:110px 0}
 .orb .r1{inset:0}.orb .r2{inset:12%;border-color:rgba(34,211,238,.5);animation-duration:14s;animation-direction:reverse}.orb .r3{inset:26%;border-color:rgba(244,114,182,.5);animation-duration:9s}
 .ring::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}.r2::after{background:var(--pink);box-shadow:0 0 18px var(--pink)}.r3::after{background:var(--amber);box-shadow:0 0 18px var(--amber)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.orb svg{width:44%;position:relative;filter:drop-shadow(0 0 30px rgba(34,211,238,.6))}
+.orb svg,.orb img{width:46%;position:relative;filter:drop-shadow(0 0 30px rgba(34,211,238,.6))}
 .about p{color:var(--mut);font-size:1.05rem;margin-bottom:16px}.about p strong{color:#fff}
 .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
 .vals div{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:18px;padding:18px;transition:.3s}.vals div:hover{border-color:var(--cyan);transform:translateY(-4px)}
@@ -272,7 +272,7 @@ body{padding-bottom:env(safe-area-inset-bottom)}
   .logos{grid-template-columns:1fr 1fr 1fr}
 }
 @media(max-width:700px){
-  header .nav{height:64px}.logo svg{height:32px}
+  header .nav{height:64px}.logo img{height:34px}.logo .lt{font-size:1.2rem}
   nav{top:64px}
   nav a{display:block;padding:6px 0;font-size:1.05rem}
   .nav .btn.sm{display:none}
